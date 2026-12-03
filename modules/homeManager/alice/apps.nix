@@ -9,6 +9,7 @@
     gnome-calculator
     kdePackages.krdc
     pdfcraft
+    telegram-desktop
     # bitwarden-desktop
     # (kodi.withPackages (kodiPkgs: with kodiPkgs; [
     #   pvr-hdhomerun
