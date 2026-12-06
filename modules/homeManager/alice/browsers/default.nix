@@ -40,6 +40,7 @@
       { id = "ddkjiahejlhfcafbddmgiahcphecmpfh"; } # ublock origin lite
       # { id = "cimiefiiaegbelhefglklhhakcgmhkai"; } # plasma browser integration
       { id = "cnjifjpddelmedmihgijeibhnjfabmlf"; } # Obsidian Web Clipper
+      { id = "mfnicocicmmlkpjnaffgihfjhdgjkdjg"; } # Opencode browse
     ];
     # Brave was dropped from nixpkgs-unstable on 2026-11-03 (no maintainer to
     # handle security updates), so it comes from the 26.05 pin while the rest
