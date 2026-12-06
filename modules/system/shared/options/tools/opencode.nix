@@ -8,6 +8,14 @@ let
   cfg = config.services.opencode;
 
   mcpServers = {
+    # Interactive Brokers' public MCP endpoint. It is OAuth-protected, so no
+    # credentials live here: the tokens are stored by OpenCode outside the Nix
+    # store (see `opencode mcp auth ibkr`). Grant only the scopes you want;
+    # mcp.orders.submit places real orders.
+    ibkr = {
+      type = "remote";
+      url = "https://api.ibkr.com/v1/api/mcp-public";
+    };
     nixos = {
       type = "local";
       command = [ "${pkgs-unstable.mcp-nixos}/bin/mcp-nixos" ];
@@ -104,9 +112,9 @@ in
         type = lib.types.bool;
         default = true;
         description = ''
-          Install and configure the bundled MCP servers (nixos,
-          language-server, fetch and memory) for every OpenCode instance on
-          this machine.
+          Install and configure the bundled MCP servers (ibkr, nixos,
+          language-server, fetch, pdf-mcp, memory and playwright) for every
+          OpenCode instance on this machine.
         '';
       };
 

@@ -183,8 +183,9 @@ sets `LIBVA_DRIVER_NAME = "iHD"` in the user session.
   systemd service (`opencode serve --hostname ... --port ...`). Its basic-auth
   username is `opencode`; set `services.opencode.hostname = "0.0.0.0"` only
   when access over Tailscale is intended. Its machine config is written to
-  `/etc/opencode/opencode.json` with MCP servers `nixos`,
-  `language-server` (`nil`), `fetch`, `memory`, and `playwright`.
+  `/etc/opencode/opencode.json` with MCP servers `ibkr` (remote, OAuth),
+  `nixos`, `language-server` (`nil`), `fetch`, `pdf-mcp`, `memory`, and
+  `playwright`.
 
 ## Desktop and session
 
