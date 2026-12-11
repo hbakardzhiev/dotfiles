@@ -10,6 +10,7 @@
     kdePackages.krdc
     pdfcraft
     telegram-desktop
+    grayjay
     # bitwarden-desktop
     # (kodi.withPackages (kodiPkgs: with kodiPkgs; [
     #   pvr-hdhomerun
